@@ -4,7 +4,9 @@
 
 ![Faroles del Andén — original cover artwork](cover.png)
 
-[Watch five seconds of real gameplay](faroles-gameplay-editorial-5s.mp4) — a continuous, silent excerpt from the public version, showing the last connections and a district completed. Recorded during agent QA, not a player testimonial.
+[Watch a complete district](faroles-gameplay-preview-landscape.mp4) · [Vertical gameplay](faroles-gameplay-preview-portrait.mp4) · [Five-second excerpt](faroles-gameplay-editorial-5s.mp4)
+
+Real gameplay from the public version, recorded during agent QA. Silent videos at original speed; the longer previews begin with one cover frame. These are demonstrations, not player testimonials.
 
 [Watch the 12-second art teaser](faroles-art-teaser.mp4) — a separate promotional artwork video.
 
