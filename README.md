@@ -4,13 +4,17 @@
 
 ![Faroles del Andén — original cover artwork](cover.png)
 
-[Watch the 12-second art teaser](faroles-art-teaser.mp4) — promotional artwork, not a gameplay recording; silent video.
+[Watch five seconds of real gameplay](faroles-gameplay-editorial-5s.mp4) — a continuous, silent excerpt from the public version, showing the last connections and a district completed. Recorded during agent QA, not a player testimonial.
+
+[Watch the 12-second art teaser](faroles-art-teaser.mp4) — a separate promotional artwork video.
 
 Rotate the connections. Bring a sleeping city back to light.
 
 A small, complete browser puzzle: twelve campaign districts, a new daily network, and an original ambient soundtrack. Play with mouse, touch, or keyboard. English and Spanish are available in Settings. No account, download, purchase, or ads are required.
 
 The green station stays fixed. Rotate the other tiles until every building has power and no cable is left open. Undo, restart, and unlimited hints let you experiment freely. Your progress stays on your device.
+
+![Actual gameplay from Faroles del Andén, captured from the public version](gameplay.png)
 
 If you try it, the optional feedback at the end of a level helps us improve. You can also [report a bug here](https://github.com/romaniguido/faroles-del-anden/issues). Please include your browser, device, district, and what happened, without personal information.
 
