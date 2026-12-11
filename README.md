@@ -4,6 +4,8 @@
 
 ![Faroles del Andén — original cover artwork](cover.png)
 
+[Watch the 12-second art teaser](faroles-art-teaser.mp4) — promotional artwork, not a gameplay recording; silent video.
+
 Rotate the connections. Bring a sleeping city back to light.
 
 A small, complete browser puzzle: twelve campaign districts, a new daily network, and an original ambient soundtrack. Play with mouse, touch, or keyboard. English and Spanish are available in Settings. No account, download, purchase, or ads are required.
